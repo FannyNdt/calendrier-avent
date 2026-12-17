@@ -13,7 +13,7 @@ window.CALENDAR_DAYS = [
     day: 1,
     title: "Fabriquer le racisme",
     intro: "Pour commencer, on remonte à la fabrique : comment des idées fausses sont devenues des « sciences », puis des évidences. Deux portes d'entrée, historiques et très concrètes.",
-    illustration: "assets/illustrations/day-01.svg",
+    illustration: "assets/illustrations/day-01.webp",
     podcasts: [
       {
         title: "La naissance du racisme",
@@ -37,7 +37,7 @@ window.CALENDAR_DAYS = [
     day: 2,
     title: "La reine du crime",
     intro: "Double ration d'Agatha : d'abord la femme derrière les romans, puis son huis clos le plus célèbre, un train bloqué dans la neige.",
-    illustration: "assets/illustrations/day-02.svg",
+    illustration: "assets/illustrations/day-02.webp",
     podcasts: [
       {
         title: "Agatha contre Christie",
@@ -61,7 +61,7 @@ window.CALENDAR_DAYS = [
     day: 3,
     title: "Ouvrir les yeux",
     intro: "Après l'histoire, le vécu : que voit-on quand on est noire en France, et que le regard blanc s'arrange pour ne pas voir ?",
-    illustration: "assets/illustrations/day-03.svg",
+    illustration: "assets/illustrations/day-03.webp",
     podcasts: [
       {
         title: "Ouvrir les yeux sur l'ignorance blanche",
@@ -85,7 +85,7 @@ window.CALENDAR_DAYS = [
     day: 4,
     title: "Elles ont changé la loi",
     intro: "Deux femmes, deux combats, un même entêtement : faire reculer la loi quand elle nous oublie.",
-    illustration: "assets/illustrations/day-04.svg",
+    illustration: "assets/illustrations/day-04.webp",
     podcasts: [
       {
         title: "Gisèle Halimi, la fauteuse de troubles",
@@ -109,7 +109,7 @@ window.CALENDAR_DAYS = [
     day: 5,
     title: "Deux docteurs qui dérangent",
     intro: "Deux Viennois, deux obsessions — se laver les mains, écouter les rêves — et la même histoire : avoir raison trop tôt, c'est encore avoir tort.",
-    illustration: "assets/illustrations/day-05.svg",
+    illustration: "assets/illustrations/day-05.webp",
     podcasts: [
       {
         title: "Docteur Semmelweis",
@@ -133,7 +133,7 @@ window.CALENDAR_DAYS = [
     day: 6,
     title: "Féminismes noirs",
     intro: "Deux voix, deux générations, une même évidence : le féminisme n'a jamais été qu'une affaire de femmes blanches.",
-    illustration: "assets/illustrations/day-06.svg",
+    illustration: "assets/illustrations/day-06.webp",
     podcasts: [
       {
         title: "Qui a peur d'Angela Davis ?",
@@ -157,7 +157,7 @@ window.CALENDAR_DAYS = [
     day: 7,
     title: "Dix sur une île, un paquebot dans la nuit",
     intro: "Deux huis clos mortels : une île déserte où les invités disparaissent un à un, et le naufrage le plus célèbre du monde, revisité en vidéo.",
-    illustration: "assets/illustrations/day-07.svg",
+    illustration: "assets/illustrations/day-07.webp",
     podcasts: [
       {
         title: "Ils étaient dix",
@@ -181,7 +181,7 @@ window.CALENDAR_DAYS = [
     day: 8,
     title: "Quand l'Histoire bascule",
     intro: "Deux dates, deux bascules : 1492, « découverte » pour les uns, conquête pour les autres ; 1933, une démocratie qui s'effondre en quelques mois.",
-    illustration: "assets/illustrations/day-08.svg",
+    illustration: "assets/illustrations/day-08.webp",
     podcasts: [
       {
         title: "Christophe Colomb, l'envers du décor",
@@ -205,7 +205,7 @@ window.CALENDAR_DAYS = [
     day: 9,
     title: "Réinventer le monde",
     intro: "Une penseuse qui voulait en finir avec le genre, et un chœur de voix qui réinventent la masculinité depuis la marge.",
-    illustration: "assets/illustrations/day-09.svg",
+    illustration: "assets/illustrations/day-09.webp",
     podcasts: [
       {
         title: "Avoir raison avec… Monique Wittig",
@@ -229,7 +229,7 @@ window.CALENDAR_DAYS = [
     day: 10,
     title: "Les baddies au pouvoir",
     intro: "Première pause pop : une reine du streaming, des mots qui font trembler l'Académie, et une histoire de domination culturelle à lire entre les lignes.",
-    illustration: "assets/illustrations/day-10.svg",
+    illustration: "assets/illustrations/day-10.webp",
     podcasts: [
       {
         title: "Aya Nakamura, les baddies au pouvoir",
@@ -245,7 +245,7 @@ window.CALENDAR_DAYS = [
     day: 11,
     title: "Une histoire queer",
     intro: "Une grande traversée dans les luttes, les nuits et les mots : l'histoire queer n'a pas commencé hier.",
-    illustration: "assets/illustrations/day-11.svg",
+    illustration: "assets/illustrations/day-11.webp",
     podcasts: [
       {
         title: "LGBT, une histoire queer",
@@ -261,7 +261,7 @@ window.CALENDAR_DAYS = [
     day: 12,
     title: "Génération désenchantée",
     intro: "Deuxième pause pop : une silhouette rousse, une voix murmurée, et toute une génération qui se reconnaît dans ses paradoxes.",
-    illustration: "assets/illustrations/day-12.svg",
+    illustration: "assets/illustrations/day-12.webp",
     podcasts: [
       {
         title: "Mylène Farmer, génération désenchantée",
@@ -277,7 +277,7 @@ window.CALENDAR_DAYS = [
     day: 13,
     title: "Rester à sa place ?",
     intro: "Deux documentaires sur ce que nos adresses et nos écoles disent de nous — et sur tout ce que nous inventons pour rester entre nous.",
-    illustration: "assets/illustrations/day-13.svg",
+    illustration: "assets/illustrations/day-13.webp",
     podcasts: [
       {
         title: "Reste dans ta classe !",
@@ -301,7 +301,7 @@ window.CALENDAR_DAYS = [
     day: 14,
     title: "La fête est politique",
     intro: "Paillettes, larmes et mégaphones : quand la piste de danse et la comédie musicale deviennent des terrains de lutte.",
-    illustration: "assets/illustrations/day-14.svg",
+    illustration: "assets/illustrations/day-14.webp",
     podcasts: [
       {
         title: "Discothérapie",
@@ -325,7 +325,7 @@ window.CALENDAR_DAYS = [
     day: 15,
     title: "Mépris de classe en famille",
     intro: "Un « beauf » imaginaire, un frère bien réel, et beaucoup de mauvaise foi : et si nos goûts musicaux en disaient plus long que nos discours ?",
-    illustration: "assets/illustrations/day-15.svg",
+    illustration: "assets/illustrations/day-15.webp",
     podcasts: [
       {
         title: "Chacun son beauf : à quoi sert le mépris de classe ?",
@@ -349,7 +349,7 @@ window.CALENDAR_DAYS = [
     day: 16,
     title: "La broyeuse et la course",
     intro: "Un épisode pour démonter le capitalisme, un autre pour comprendre pourquoi on va quand même courir autour du parc. Le hamster, c'est nous.",
-    illustration: "assets/illustrations/day-16.svg",
+    illustration: "assets/illustrations/day-16.webp",
     podcasts: [
       {
         title: "Comment démonter la broyeuse capitaliste ?",
@@ -373,7 +373,7 @@ window.CALENDAR_DAYS = [
     day: 17,
     title: "Au nom de Dieu",
     intro: "Un jour plus grave : comment les religions, qui parlent de paix, ont-elles si souvent justifié la guerre ?",
-    illustration: "assets/illustrations/day-17.svg",
+    illustration: "assets/illustrations/day-17.webp",
     podcasts: [
       {
         title: "Tuer et mourir au nom de Dieu",
@@ -389,7 +389,7 @@ window.CALENDAR_DAYS = [
     day: 18,
     title: "La Palestine, une histoire",
     intro: "Un diptyque pour prendre le temps de l'histoire. Premier volet : comment s'est forgée l'identité d'un peuple, bien avant le conflit tel qu'on le raconte aujourd'hui.",
-    illustration: "assets/illustrations/day-18.svg",
+    illustration: "assets/illustrations/day-18.webp",
     podcasts: [
       {
         title: "Les Palestiniens et la question palestinienne",
@@ -405,7 +405,7 @@ window.CALENDAR_DAYS = [
     day: 19,
     title: "Les bougies du désenchantement",
     intro: "Second volet : l'autre récit, celui d'un État né d'un rêve et d'un traumatisme, qui interroge sans cesse sa propre identité.",
-    illustration: "assets/illustrations/day-19.svg",
+    illustration: "assets/illustrations/day-19.webp",
     podcasts: [
       {
         title: "2018, les 70 ans d'Israël : les bougies du désenchantement",
@@ -421,7 +421,7 @@ window.CALENDAR_DAYS = [
     day: 20,
     title: "Pas mes fils",
     intro: "Une série qui commence par un déni — « pas mes fils » — et finit par une question : quelle masculinité voulons-nous transmettre ?",
-    illustration: "assets/illustrations/day-20.svg",
+    illustration: "assets/illustrations/day-20.webp",
     podcasts: [
       {
         title: "Pas mes fils",
@@ -437,7 +437,7 @@ window.CALENDAR_DAYS = [
     day: 21,
     title: "La guerre mondiale contre les femmes",
     intro: "Deux jours pour regarder en face une réalité que le mot « féminicide » a rendue visible. D'abord, son ampleur mondiale.",
-    illustration: "assets/illustrations/day-21.svg",
+    illustration: "assets/illustrations/day-21.webp",
     podcasts: [
       {
         title: "Féminicides, la guerre mondiale contre les femmes",
@@ -453,7 +453,7 @@ window.CALENDAR_DAYS = [
     day: 22,
     title: "Crimes contre une moitié du monde",
     intro: "Puis une conversation en deux temps avec l'historienne Christelle Taraud : pourquoi ces crimes ne sont ni des accidents, ni des faits divers.",
-    illustration: "assets/illustrations/day-22.svg",
+    illustration: "assets/illustrations/day-22.webp",
     podcasts: [
       {
         title: "Féminicides, crimes contre une moitié du monde (1/2)",
@@ -477,7 +477,7 @@ window.CALENDAR_DAYS = [
     day: 23,
     title: "Combats",
     intro: "À la veille du réveillon, un shot de courage : le plus grand boxeur du monde n'a pas seulement gagné des combats, il a tenu tête à un pays entier.",
-    illustration: "assets/illustrations/day-23.svg",
+    illustration: "assets/illustrations/day-23.webp",
     podcasts: [
       {
         title: "Mohamed Ali, combats",
@@ -493,7 +493,7 @@ window.CALENDAR_DAYS = [
     day: 24,
     title: "Noël au coin du feu",
     intro: "La case du réveillon : un conte pour réchauffer le cœur, un meurtre en chambre close pour frissonner sous le plaid. Joyeux Noël !",
-    illustration: "assets/illustrations/day-24.svg",
+    illustration: "assets/illustrations/day-24.webp",
     podcasts: [
       {
         title: "Contes de Noël de Charles Dickens",

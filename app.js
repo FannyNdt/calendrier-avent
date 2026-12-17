@@ -23,10 +23,10 @@
   // Couleur de porte de chaque case : tons sourds assortis aux vignettes graphite
   // (papier toné, pierre, sauge, pin, argile, bourgogne éteint…).
   const DOOR_COLORS = [
-    "#E9E2D0", "#8B9684", "#46543F", "#C6BBA3", "#9C7B6B", "#6E4542",
-    "#7C8690", "#E9E2D0", "#A79B86", "#46543F", "#8B9684", "#5D4A44",
-    "#E9E2D0", "#6E4542", "#C6BBA3", "#46543F", "#7C8690", "#9C7B6B",
-    "#8B9684", "#E9E2D0", "#46543F", "#6E4542", "#A79B86", "#3F4A3C",
+    "#F2E9D8", "#29483D", "#762F3D", "#27364D", "#C87960", "#A8A17E",
+    "#762F3D", "#F2E9D8", "#A8A17E", "#27364D", "#762F3D", "#D6C6AA",
+    "#29483D", "#C29A55", "#F2E9D8", "#D6C6AA", "#29483D", "#29483D",
+    "#C87960", "#A8A17E", "#27364D", "#F2E9D8", "#27364D", "#762F3D",
   ];
 
   const MONTHS_FR = ["janvier", "février", "mars", "avril", "mai", "juin",
@@ -82,7 +82,7 @@
     const g = parseInt(h.slice(2, 4), 16) / 255;
     const b = parseInt(h.slice(4, 6), 16) / 255;
     const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
-    return lum < 0.45 ? "#FFF7E6" : "#262219";
+    return lum < 0.45 ? "#F2E9D8" : "#27364D";
   }
 
   const LOCK_SVG =
@@ -141,7 +141,7 @@
       // Face avant : la porte
       const front = document.createElement("span");
       front.className = "face door";
-      const bg = DOOR_COLORS[day - 1] || "#E9A820";
+      const bg = DOOR_COLORS[day - 1] || "#C29A55";
       front.style.backgroundColor = bg;
       front.style.color = textColorFor(bg);
       front.innerHTML =
