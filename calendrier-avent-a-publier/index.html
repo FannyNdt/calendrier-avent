@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Un calendrier à écouter — 24 podcasts pour décembre</title>
+  <meta name="description" content="Un calendrier de l'avent podcastique : 24 cases à ouvrir du 1er au 24 décembre, histoire et société.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>24 jours · 24 écoutes · <span id="seasonLabel">décembre</span></span>
+      </div>
+      <div class="top-actions">
+        <span class="progress" id="progress" role="status">0 / 24 cases ouvertes</span>
+        <button class="ghost-btn" id="previewToggle" type="button" aria-pressed="false" hidden
+                title="Pour toi, qui offres le calendrier : débloque toutes les cases pour les vérifier.">
+          👁 Aperçu complet
+        </button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">Calendrier de l'avent podcastique</p>
+      <h1>Un calendrier <em>à écouter</em><span id="recipientLine"></span></h1>
+      <p class="lead" id="greetingText">24 podcasts à découvrir, un par jour, du 1er au 24 décembre.</p>
+      <ol class="steps">
+        <li><strong>1.</strong> Clique la case du jour</li>
+        <li><strong>2.</strong> Ouvre la porte</li>
+        <li><strong>3.</strong> Clique l’illustration pour écouter</li>
+      </ol>
+      <p class="note">Histoire, féminismes, racisme, classe sociale, pop culture… et deux surprises pour le réveillon. Les cases se débloquent jour après jour — promis, pas de triche.</p>
+    </section>
+
+    <main>
+      <section class="grid" id="grid" aria-label="Les 24 cases du calendrier"></section>
+    </main>
+
+    <footer class="footer">
+      <p>Chaque podcast s’écoute sur son site d’origine&nbsp;: Radio France, Spotify, ARTE Radio ou YouTube.</p>
+      <p id="senderLine"></p>
+    </footer>
+  </div>
+
+  <!-- Fenêtre de détail d'une case -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Fermer">×</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <div class="modal-body">
+        <p class="day-kicker" id="modalKicker"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="intro" id="modalIntro"></p>
+        <div id="podcastList" class="podcast-list"></div>
+        <nav class="modal-nav" aria-label="Naviguer entre les cases">
+          <button class="nav-btn" id="prevDay" type="button">← Case précédente</button>
+          <button class="nav-btn" id="nextDay" type="button">Case suivante →</button>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
