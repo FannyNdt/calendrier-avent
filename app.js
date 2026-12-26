@@ -20,28 +20,28 @@
   const prevBtn = document.getElementById("prevDay");
   const nextBtn = document.getElementById("nextDay");
 
-  // Couleur de porte de chaque case : tons sourds assortis aux vignettes graphite
-  // (papier toné, pierre, sauge, pin, argile, bourgogne éteint…).
+  // Couleur de porte de chaque case : crème papier dominante, bordeaux / sapin /
+  // nuit en alternance — et le 24 en bordeaux (case précieuse, comme son illustration).
   const DOOR_COLORS = [
-    "#F2E9D8", "#29483D", "#762F3D", "#27364D", "#C87960", "#A8A17E",
-    "#762F3D", "#F2E9D8", "#A8A17E", "#27364D", "#762F3D", "#D6C6AA",
-    "#29483D", "#C29A55", "#F2E9D8", "#D6C6AA", "#29483D", "#29483D",
-    "#C87960", "#A8A17E", "#27364D", "#F2E9D8", "#27364D", "#762F3D",
+    "#F2E9D8", "#762F3D", "#F2E9D8", "#29483D", "#F2E9D8", "#27364D",
+    "#F2E9D8", "#762F3D", "#F2E9D8", "#29483D", "#F2E9D8", "#27364D",
+    "#F2E9D8", "#762F3D", "#F2E9D8", "#29483D", "#F2E9D8", "#27364D",
+    "#F2E9D8", "#762F3D", "#F2E9D8", "#29483D", "#F2E9D8", "#762F3D",
   ];
 
   const MONTHS_FR = ["janvier", "février", "mars", "avril", "mai", "juin",
                      "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 
-  // Année du calendrier : cette année, ou la suivante si le 24 décembre est passé
+  // Année fixe du calendrier : 2026. Après le 24 décembre 2026, toutes les
+  // cases restent accessibles (aucune bascule automatique vers 2027).
+  const CALENDAR_YEAR = 2026;
   const now = new Date();
-  let year = now.getFullYear();
-  if (now > new Date(year, 11, 24, 23, 59, 59)) year += 1;
+  const year = CALENDAR_YEAR;
 
-  const sameYear = year === now.getFullYear();
   const reached = (day) =>
-    state.preview || (sameYear && now.getTime() >= new Date(year, 11, day).getTime());
+    state.preview || now.getTime() >= new Date(year, 11, day).getTime();
   const isToday = (day) =>
-    sameYear && now.getMonth() === 11 && now.getDate() === day;
+    now.getFullYear() === year && now.getMonth() === 11 && now.getDate() === day;
 
   // ── État ──────────────────────────────────────────────────
   // Le mode aperçu (déblocage total) n'existe que si l'URL contient ?apercu=1
@@ -82,7 +82,7 @@
     const g = parseInt(h.slice(2, 4), 16) / 255;
     const b = parseInt(h.slice(4, 6), 16) / 255;
     const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
-    return lum < 0.45 ? "#F2E9D8" : "#27364D";
+    return lum < 0.45 ? "#F2E9D8" : "#762F3D";
   }
 
   const LOCK_SVG =
@@ -141,7 +141,7 @@
       // Face avant : la porte
       const front = document.createElement("span");
       front.className = "face door";
-      const bg = DOOR_COLORS[day - 1] || "#C29A55";
+      const bg = DOOR_COLORS[day - 1] || "#E9A820";
       front.style.backgroundColor = bg;
       front.style.color = textColorFor(bg);
       front.innerHTML =
